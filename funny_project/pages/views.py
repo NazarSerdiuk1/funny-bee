@@ -1,5 +1,4 @@
 from django.shortcuts import render, redirect
-from django.contrib import messages
 from .models import ContactMessage
 from catalog.models import Product
 
@@ -28,6 +27,6 @@ def contacts_view(request):
                 message=message_text
             )
             
-            return redirect('contacts')
+            return redirect('pages:contacts')
             
     return render(request, 'contacts.html')
